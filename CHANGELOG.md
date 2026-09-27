@@ -1,2 +1,3 @@
 - 2025-05-02: docs: add related guides
 - 2026-01-19: docs: refresh links
+- 2026-09-27: chore: minor wording
